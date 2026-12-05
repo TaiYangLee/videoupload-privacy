@@ -1,0 +1,240 @@
+<!DOCTYPE html>
+<html lang="zh-Hant">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>隱私權政策 Privacy Policy — videoupload</title>
+  <meta name="description" content="HealthChildVideo健康頻道 內部工具 videoupload 的隱私權政策。Privacy policy for the internal videoupload tool used by the HealthChildVideo健康頻道 team.">
+  <style>
+    :root {
+      --bg: #f6f3ee;
+      --paper: #fffcf8;
+      --ink: #1c1917;
+      --muted: #57534e;
+      --line: #e7e0d6;
+      --accent: #0f5c57;
+      --accent-hover: #0a3f3b;
+    }
+    * { box-sizing: border-box; }
+    html { scroll-behavior: smooth; }
+    body {
+      margin: 0;
+      background: var(--bg);
+      color: var(--ink);
+      font-family: "PingFang TC", "Noto Sans TC", "Microsoft JhengHei", "Hiragino Sans GB", system-ui, -apple-system, sans-serif;
+      line-height: 1.7;
+      font-size: 1.05rem;
+    }
+    a {
+      color: var(--accent);
+      text-underline-offset: 0.15em;
+    }
+    a:hover { color: var(--accent-hover); }
+    a:focus-visible {
+      outline: 2px solid var(--accent);
+      outline-offset: 3px;
+    }
+    .wrap {
+      max-width: 44rem;
+      margin: 0 auto;
+      padding: 2.5rem 1.25rem 4rem;
+    }
+    header {
+      padding-bottom: 1.75rem;
+      border-bottom: 1px solid var(--line);
+      margin-bottom: 2rem;
+    }
+    .kicker {
+      letter-spacing: 0.08em;
+      text-transform: uppercase;
+      font-size: 0.75rem;
+      color: var(--muted);
+      margin: 0 0 0.5rem;
+    }
+    h1 {
+      font-size: clamp(1.6rem, 4vw, 2.15rem);
+      line-height: 1.25;
+      font-weight: 700;
+      margin: 0 0 0.75rem;
+    }
+    .sub {
+      margin: 0;
+      color: var(--muted);
+    }
+    .meta {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 0.5rem 1rem;
+      margin-top: 1.25rem;
+      font-size: 0.95rem;
+      color: var(--muted);
+    }
+    nav {
+      background: var(--paper);
+      border: 1px solid var(--line);
+      border-radius: 12px;
+      padding: 1rem 1.15rem;
+      margin-bottom: 2rem;
+    }
+    nav p {
+      margin: 0 0 0.5rem;
+      font-weight: 650;
+    }
+    nav ol {
+      margin: 0;
+      padding-left: 1.2rem;
+    }
+    nav li { margin: 0.15rem 0; }
+    section {
+      margin: 0 0 2rem;
+      padding: 0;
+    }
+    h2 {
+      font-size: 1.2rem;
+      line-height: 1.35;
+      margin: 0 0 0.85rem;
+      padding-top: 0.25rem;
+    }
+    p { margin: 0 0 0.85rem; }
+    .en {
+      color: #3f3a36;
+    }
+    ul {
+      margin: 0 0 0.85rem;
+      padding-left: 1.25rem;
+    }
+    li { margin: 0.2rem 0; }
+    code {
+      font-family: ui-monospace, SFMono-Regular, Menlo, Consolas, monospace;
+      font-size: 0.92em;
+      background: #efeae2;
+      padding: 0.05em 0.35em;
+      border-radius: 4px;
+    }
+    footer {
+      margin-top: 2.5rem;
+      padding-top: 1.25rem;
+      border-top: 1px solid var(--line);
+      color: var(--muted);
+      font-size: 0.95rem;
+    }
+    footer p { margin: 0 0 0.5rem; }
+    @media (min-width: 640px) {
+      .wrap { padding: 3.25rem 1.5rem 5rem; }
+    }
+  </style>
+</head>
+<body>
+  <div class="wrap">
+    <header>
+      <p class="kicker">videoupload</p>
+      <h1>隱私權政策<br>Privacy Policy</h1>
+      <p class="sub">HealthChildVideo健康頻道 內部上傳工具的資料處理說明。<br>How the internal upload tool of HealthChildVideo健康頻道 handles data.</p>
+      <div class="meta">
+        <span>生效日期 Effective date：2026-12-05</span>
+      </div>
+    </header>
+
+    <nav aria-label="目錄 Table of contents">
+      <p>目錄 / Contents</p>
+      <ol>
+        <li><a href="#intro">簡介 / Introduction</a></li>
+        <li><a href="#operator">營運者 / Operator</a></li>
+        <li><a href="#tool">本工具說明 / About this tool</a></li>
+        <li><a href="#youtube-api">YouTube API 服務 / YouTube API Services</a></li>
+        <li><a href="#data">存取的資料 / Data accessed</a></li>
+        <li><a href="#storage">儲存與使用 / Storage and use</a></li>
+        <li><a href="#sharing">資料分享 / Sharing</a></li>
+        <li><a href="#retention">保留與刪除 / Retention and deletion</a></li>
+        <li><a href="#revoke">撤銷授權 / Revoking access</a></li>
+        <li><a href="#cookies">Cookie 與分析 / Cookies and analytics</a></li>
+        <li><a href="#changes">政策變更 / Changes</a></li>
+        <li><a href="#contact">聯絡方式 / Contact</a></li>
+      </ol>
+    </nav>
+
+    <main>
+      <section id="intro">
+        <h2>1. 簡介 / Introduction</h2>
+        <p>本隱私權政策說明 HealthChildVideo健康頻道 團隊的內部指令列上傳工具「videoupload」如何使用 YouTube API 服務，以及如何處理相關資料。</p>
+        <p class="en" lang="en">This Privacy Policy explains how the HealthChildVideo健康頻道 team’s internal command-line upload tool “videoupload” uses YouTube API Services, and how related data is handled.</p>
+      </section>
+
+      <section id="operator">
+        <h2>2. 營運者 / Operator</h2>
+        <p>本工具由 HealthChildVideo健康頻道 的 YouTube 頻道團隊營運。頻道網址：<a href="https://www.youtube.com/channel/UCP-36q9ZfLAE_m5NZSbex6Q">https://www.youtube.com/channel/UCP-36q9ZfLAE_m5NZSbex6Q</a>。聯絡信箱：<a href="mailto:taiyanglee488@gmail.com">taiyanglee488@gmail.com</a>。</p>
+        <p class="en" lang="en">The operator is the HealthChildVideo健康頻道 YouTube channel team. Channel URL: <a href="https://www.youtube.com/channel/UCP-36q9ZfLAE_m5NZSbex6Q">https://www.youtube.com/channel/UCP-36q9ZfLAE_m5NZSbex6Q</a>. Contact email: <a href="mailto:taiyanglee488@gmail.com">taiyanglee488@gmail.com</a>.</p>
+      </section>
+
+      <section id="tool">
+        <h2>3. 本工具說明 / About this tool</h2>
+        <p>videoupload 是僅供頻道擁有者與團隊使用的內部指令列上傳指令稿，不對外提供服務，亦無其他使用者。</p>
+        <p class="en" lang="en">videoupload is an internal command-line upload script used only by the channel owner and team. It is not offered to the public and has no other users.</p>
+      </section>
+
+      <section id="youtube-api">
+        <h2>4. YouTube API 服務 / YouTube API Services</h2>
+        <p>本工具使用 YouTube API 服務。使用本工具時，相關使用亦受 <a href="https://www.youtube.com/t/terms">YouTube 服務條款</a> 與 <a href="https://policies.google.com/privacy">Google 隱私權政策</a> 約束。</p>
+        <p class="en" lang="en">This tool uses YouTube API Services. Use of the tool is also subject to the <a href="https://www.youtube.com/t/terms">YouTube Terms of Service</a> and the <a href="https://policies.google.com/privacy">Google Privacy Policy</a>.</p>
+      </section>
+
+      <section id="data">
+        <h2>5. 存取的資料 / Data accessed</h2>
+        <p>本工具經授權後存取的資料為：已授權頻道的基本資料，以及團隊自行上傳的影片與其中繼資料。使用的 OAuth 授權範圍為 <code>youtube.upload</code> 與 <code>youtube.readonly</code>。</p>
+        <p class="en" lang="en">The data accessed after authorization is the authorized channel’s basic information, and the videos and metadata that the team itself uploads. The OAuth scopes used are <code>youtube.upload</code> and <code>youtube.readonly</code>.</p>
+      </section>
+
+      <section id="storage">
+        <h2>6. 儲存與使用 / Storage and use</h2>
+        <p>OAuth 權杖僅儲存在團隊自己的私人電腦上。資料僅在上傳所需期間內保留，不用於廣告。</p>
+        <p class="en" lang="en">OAuth tokens are stored only on the team’s own private machine. Data is retained only as long as needed for uploading and is not used for advertising.</p>
+      </section>
+
+      <section id="sharing">
+        <h2>7. 資料分享 / Sharing</h2>
+        <p>資料絕不出售、分享或轉讓給第三方。</p>
+        <p class="en" lang="en">Data is never sold, shared, or transferred to third parties.</p>
+      </section>
+
+      <section id="retention">
+        <h2>8. 保留與刪除 / Retention and deletion</h2>
+        <p>資料僅在上傳所需期間內保留。當存取權被撤銷，或以來信提出要求時，相關資料將予刪除。</p>
+        <p class="en" lang="en">Data is retained only as long as needed for uploading. Data is deleted when access is revoked, or upon request by email.</p>
+      </section>
+
+      <section id="revoke">
+        <h2>9. 撤銷授權 / Revoking access</h2>
+        <p>使用者可於下列頁面撤銷本工具的存取權：</p>
+        <p class="en" lang="en">Users can revoke this tool’s access at the following pages:</p>
+        <ul>
+          <li><a href="https://myaccount.google.com/permissions">https://myaccount.google.com/permissions</a></li>
+          <li><a href="https://security.google.com/settings/security/permissions">https://security.google.com/settings/security/permissions</a></li>
+        </ul>
+      </section>
+
+      <section id="cookies">
+        <h2>10. Cookie 與分析 / Cookies and analytics</h2>
+        <p>本工具不使用 cookie，亦不以分析工具追蹤使用情形。本政策網頁本身亦不使用 cookie 或分析工具。</p>
+        <p class="en" lang="en">The tool does not use cookies and does not use analytics to track usage. This policy page itself also does not use cookies or analytics.</p>
+      </section>
+
+      <section id="changes">
+        <h2>11. 政策變更 / Changes</h2>
+        <p>本政策如有變更，將公布於本頁。本政策生效日期為 2026 年 12 月 5 日（2026-12-05）。</p>
+        <p class="en" lang="en">Changes to this policy will be posted on this page. The effective date of this policy is 5 December 2026 (2026-12-05).</p>
+      </section>
+
+      <section id="contact">
+        <h2>12. 聯絡方式 / Contact</h2>
+        <p>如有疑問，或要求刪除資料，請寄信至 <a href="mailto:taiyanglee488@gmail.com">taiyanglee488@gmail.com</a>。</p>
+        <p class="en" lang="en">For questions, or to request deletion of data, email <a href="mailto:taiyanglee488@gmail.com">taiyanglee488@gmail.com</a>.</p>
+      </section>
+    </main>
+
+    <footer>
+      <p>本頁僅為 videoupload 的隱私權政策，不對外提供該工具。</p>
+      <p class="en" lang="en">This page is the privacy policy for videoupload. The tool itself is not offered to the public.</p>
+    </footer>
+  </div>
+</body>
+</html>
