@@ -1,0 +1,189 @@
+<!DOCTYPE html>
+<html lang="zh-Hant">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>videoupload — 首頁 Home</title>
+  <meta name="description" content="HealthChildVideo健康頻道 內部上傳工具 videoupload 首頁。Home page of the internal videoupload tool. This app uses YouTube API Services.">
+  <style>
+    :root {
+      --bg: #f6f3ee;
+      --paper: #fffcf8;
+      --ink: #1c1917;
+      --muted: #57534e;
+      --line: #e7e0d6;
+      --accent: #0f5c57;
+      --accent-hover: #0a3f3b;
+    }
+    * { box-sizing: border-box; }
+    html { scroll-behavior: smooth; }
+    body {
+      margin: 0;
+      background: var(--bg);
+      color: var(--ink);
+      font-family: "PingFang TC", "Noto Sans TC", "Microsoft JhengHei", "Hiragino Sans GB", system-ui, -apple-system, sans-serif;
+      line-height: 1.7;
+      font-size: 1.05rem;
+    }
+    a {
+      color: var(--accent);
+      text-underline-offset: 0.15em;
+    }
+    a:hover { color: var(--accent-hover); }
+    a:focus-visible {
+      outline: 2px solid var(--accent);
+      outline-offset: 3px;
+    }
+    .wrap {
+      max-width: 44rem;
+      margin: 0 auto;
+      padding: 2.5rem 1.25rem 4rem;
+    }
+    header {
+      padding-bottom: 1.75rem;
+      border-bottom: 1px solid var(--line);
+      margin-bottom: 2rem;
+    }
+    .kicker {
+      letter-spacing: 0.08em;
+      text-transform: uppercase;
+      font-size: 0.75rem;
+      color: var(--muted);
+      margin: 0 0 0.5rem;
+    }
+    h1 {
+      font-size: clamp(1.6rem, 4vw, 2.15rem);
+      line-height: 1.25;
+      font-weight: 700;
+      margin: 0 0 0.75rem;
+    }
+    .sub {
+      margin: 0;
+      color: var(--muted);
+    }
+    .meta {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 0.5rem 1rem;
+      margin-top: 1.25rem;
+      font-size: 0.95rem;
+      color: var(--muted);
+    }
+    nav {
+      background: var(--paper);
+      border: 1px solid var(--line);
+      border-radius: 12px;
+      padding: 1rem 1.15rem;
+      margin-bottom: 2rem;
+    }
+    nav p {
+      margin: 0 0 0.5rem;
+      font-weight: 650;
+    }
+    nav ol {
+      margin: 0;
+      padding-left: 1.2rem;
+    }
+    nav li { margin: 0.15rem 0; }
+    section {
+      margin: 0 0 2rem;
+      padding: 0;
+    }
+    h2 {
+      font-size: 1.2rem;
+      line-height: 1.35;
+      margin: 0 0 0.85rem;
+      padding-top: 0.25rem;
+    }
+    p { margin: 0 0 0.85rem; }
+    .en {
+      color: #3f3a36;
+    }
+    ul {
+      margin: 0 0 0.85rem;
+      padding-left: 1.25rem;
+    }
+    li { margin: 0.2rem 0; }
+    code {
+      font-family: ui-monospace, SFMono-Regular, Menlo, Consolas, monospace;
+      font-size: 0.92em;
+      background: #efeae2;
+      padding: 0.05em 0.35em;
+      border-radius: 4px;
+    }
+    footer {
+      margin-top: 2.5rem;
+      padding-top: 1.25rem;
+      border-top: 1px solid var(--line);
+      color: var(--muted);
+      font-size: 0.95rem;
+    }
+    footer p { margin: 0 0 0.5rem; }
+    @media (min-width: 640px) {
+      .wrap { padding: 3.25rem 1.5rem 5rem; }
+    }
+  
+    .topnav { display:flex; flex-wrap:wrap; gap:0.5rem 1.25rem; margin:0 0 1.5rem; font-size:0.95rem; font-weight:600; }
+    .attr { background:var(--paper); border:1px solid var(--line); border-left:4px solid #cc0000; border-radius:12px; padding:1rem 1.15rem; margin:0 0 2rem; }
+    .attr strong { font-size:1.1rem; }
+    .yt { font-weight:700; }
+    .links { display:flex; flex-wrap:wrap; gap:0.75rem; margin:0 0 2rem; }
+    .links a { display:inline-block; background:var(--accent); color:#fff; text-decoration:none; padding:0.6rem 1.1rem; border-radius:10px; font-weight:600; }
+    .links a:hover { background:var(--accent-hover); color:#fff; }
+  </style>
+</head>
+<body>
+  <div class="wrap">
+    <nav class="topnav" aria-label="網站導覽 Site navigation" style="background:none;border:0;padding:0"><a href="home.html" aria-current="page">首頁 Home</a><a href="index.html">隱私權政策 Privacy Policy</a><a href="terms.html">服務條款 Terms of Service</a></nav>
+    <header>
+      <p class="kicker">videoupload</p>
+      <h1>videoupload<br>HealthChildVideo健康頻道 內部上傳工具</h1>
+      <p class="sub">Internal YouTube upload tool for the HealthChildVideo健康頻道 team.</p>
+      <div class="meta"><span>生效日期 Effective date：2026-12-05</span></div>
+    </header>
+    <main>
+      <div class="attr" role="note">
+        <p><strong>This app uses <a href="https://www.youtube.com/t/terms">YouTube API Services</a>.</strong></p>
+        <p class="en" lang="en">By using this app you are also agreeing to be bound by the <a href="https://www.youtube.com/t/terms">YouTube Terms of Service</a>. See the <a href="https://policies.google.com/privacy">Google Privacy Policy</a>.</p>
+        <p>本應用程式使用 <a href="https://www.youtube.com/t/terms">YouTube API 服務</a>。使用本應用程式即表示您同意受 <a href="https://www.youtube.com/t/terms">YouTube 服務條款</a>約束，並請參閱 <a href="https://policies.google.com/privacy">Google 隱私權政策</a>。</p>
+      </div>
+
+      <div class="links">
+        <a href="index.html">隱私權政策 / Privacy Policy</a>
+        <a href="terms.html">服務條款 / Terms of Service</a>
+      </div>
+
+      <section id="about">
+        <h2>關於本應用程式 / About this app</h2>
+        <p><strong>videoupload</strong> 是 HealthChildVideo健康頻道 團隊自用的內部影片上傳工具（指令列指令稿），透過 <span class="yt">YouTube</span> Data API v3 將團隊製作的兒童教育短片上傳到自己的 <span class="yt">YouTube</span> 頻道，不對外公開，亦無其他使用者。</p>
+        <p class="en" lang="en"><strong>videoupload</strong> is an internal video upload tool (a command-line script) used by the HealthChildVideo健康頻道 team. It uses the <span class="yt">YouTube</span> Data API v3 to upload the team’s own children’s educational short videos to the team’s own <span class="yt">YouTube</span> channel. It is not offered to the public and has no other users.</p>
+      </section>
+
+      <section id="how">
+        <h2>如何使用 YouTube API 服務 / How it uses YouTube API Services</h2>
+        <ul>
+          <li>上傳影片、標題、說明、標籤與縮圖至頻道擁有者的 <span class="yt">YouTube</span> 頻道（<code>youtube.upload</code>）。<br><span class="en" lang="en">Uploads videos, titles, descriptions, tags and thumbnails to the channel owner’s <span class="yt">YouTube</span> channel (<code>youtube.upload</code>).</span></li>
+          <li>讀取已授權頻道的基本資料與上傳狀態（<code>youtube.readonly</code>）。<br><span class="en" lang="en">Reads the authorized channel’s basic information and upload status (<code>youtube.readonly</code>).</span></li>
+          <li>每次上傳前須經頻道擁有者明確核准；預設以「不公開（private）」上傳。<br><span class="en" lang="en">The channel owner must explicitly approve every upload; videos are uploaded as private by default.</span></li>
+        </ul>
+      </section>
+
+      <section id="channel">
+        <h2>頻道 / Channel</h2>
+        <p>HealthChildVideo健康頻道：<a href="https://www.youtube.com/channel/UCP-36q9ZfLAE_m5NZSbex6Q">https://www.youtube.com/channel/UCP-36q9ZfLAE_m5NZSbex6Q</a></p>
+        <p class="en" lang="en">Operator contact: <a href="mailto:taiyanglee488@gmail.com">taiyanglee488@gmail.com</a></p>
+      </section>
+
+      <section id="revoke">
+        <h2>撤銷授權 / Revoke access</h2>
+        <p>您可隨時於 <a href="https://security.google.com/settings/security/permissions">Google 帳戶權限頁面</a> 撤銷本應用程式的存取權。詳情請見<a href="index.html">隱私權政策</a>。</p>
+        <p class="en" lang="en">You can revoke this app’s access at any time on the <a href="https://security.google.com/settings/security/permissions">Google Account permissions page</a>. See the <a href="index.html">Privacy Policy</a> for details.</p>
+      </section>
+    </main>
+    <footer>
+      <p><a href="home.html">首頁 Home</a> ｜ <a href="index.html">隱私權政策 Privacy Policy</a> ｜ <a href="terms.html">服務條款 Terms of Service</a> ｜ <a href="https://www.youtube.com/t/terms">YouTube Terms of Service</a> ｜ <a href="https://policies.google.com/privacy">Google Privacy Policy</a></p>
+      <p>聯絡 Contact：<a href="mailto:taiyanglee488@gmail.com">taiyanglee488@gmail.com</a></p>
+    </footer>
+  </div>
+</body>
+</html>
